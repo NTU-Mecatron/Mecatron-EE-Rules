@@ -31,3 +31,6 @@ Append-only.
 
 ## 2026-12-02 — PCB rule 3 exemption for passives (user decision)
 - Maintainer: passive components (resistors, capacitors, and so on) do not need a pin-1 mark. Updated `rules/04-pcb.md` rule 3 on branch docs/ste-style (PR #2). Added open question: polarized capacitors (polarity mark) not discussed.
+
+## 2026-12-02 — Rule: footprint anchor at the center (user decision)
+- User: the footprint anchor must be the center of the footprint; they always move parts from the center. Added rule 15 "Footprint origin" to `rules/04-pcb.md` (branch docs/ste-style, PR #2). My definition (to confirm): center of the courtyard, all pads inside the courtyard.

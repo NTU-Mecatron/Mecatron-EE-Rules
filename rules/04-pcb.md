@@ -8,6 +8,9 @@ The maintainers gave these rules on 2026-12-02. Tags: **REVIEW** (person or agen
 3. **REVIEW** Mark pin 1. Exceptions: connectors, and passive components such as resistors and capacitors.
 4. **REVIEW** On a connector, mark `+` at the positive pin or pins.
 
+## Footprint origin
+15. **REVIEW** Put the footprint anchor (origin) at the center of the footprint. Use the center of the courtyard. All pads must be inside the courtyard. The maintainers always move parts from the center.
+
 ## Board identification
 Put all items on the silkscreen:
 5. **REVIEW** Board name.
