@@ -18,3 +18,6 @@ Append-only.
 - Maintainer answers: (1) ref hidden on silkscreen only, normally on fab too; (2) names ordered most contributions -> vetting; (3) text >= 1 mm; (4) via 0.6 dia / 0.3 drill confirmed; (5) Mecatron mark = silkscreen text; (6) all board edges on 1 mm grid, 3 mm fillet typical, M3 holes at corners 3 mm in at the edge, state reason when not possible.
 - Added `template/mecatron.kicad_dru` (min track 0.2 mm, via dia 0.6, drill 0.3). Verified with kicad-cli 10.0.8 `pcb drc` on a synthetic board in the session scratchpad (no repo board touched): 0.1 mm track and 0.5/0.2 via each produced a rule violation. Not tested on a real project.
 - My interpretation flagged as open question: hole position = 3 mm from both edges. Name label format/mark text still open.
+
+## 2026-12-02 — Open questions answered
+- Hole position confirmed (centre 3 mm from both edges); name label format `Riley THD | Hao Cheng Jing | Scott CJX` (one line, names only, ` | ` separated, example from maintainer); min silkscreen stroke 0.1 mm. Only the Mecatron mark text/size/placement remains open.
