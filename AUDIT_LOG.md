@@ -28,3 +28,6 @@ Append-only.
 ## 2026-12-02 — Docs rewritten in STE / short style (user-requested)
 - Style: ASD-STE100 + i-have-adhd rules (short sentences, imperative, numbered steps). Rewrote README, AGENTS.md, rules/01-06 (content kept; rule 4 in 02 no longer says "once merged"), template/AGENTS.md and the 3 skills.
 - Not rewritten: AUDIT_LOG.md (history), template files copied from ee-usb-expansion (licenses, docs, citation, .gitignore), `.github/pull_request_template.md`, workflow files, tools/check_repo.py.
+
+## 2026-12-02 — Rule: 3-pin connectors marked U V W (user decision)
+- User: "if its 3 pins, use uvw". Added to `rules/04-pcb.md` rule 5: 3-pin connectors with three equal pins get U, V, W silkscreen marks (pin 1 = U, 2 = V, 3 = W) instead of `+`. Mapping of pins to letters is my assumption (pin order).
