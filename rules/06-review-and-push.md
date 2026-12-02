@@ -1,19 +1,19 @@
-# 06 — Review and push
+# 06 Review and push
 
-1. **REVIEW** Nobody pushes directly to `main`. Develop on a branch (never merge your own project to `main` without a PR + review).
-2. **REVIEW** To request review, open a PR from your working branch to `main` and request a reviewer. All review files are in the PR.
-3. **REVIEW** Do not close the PR yourself. Update the same PR until merged; then the branch is deleted and a new one is created for the next working version.
-4. **ENFORCED (PROPOSED path)** Every PR and every outward-facing change must contain **everything needed to review without downloading or opening KiCad**, in `HDK/<Project>/review/`:
+1. **REVIEW** Do not push to `main`. Work on a branch. Merge only with a PR and a review.
+2. **REVIEW** To ask for a review, open a PR from your branch to `main`. Ask a reviewer. Put all review files in the PR.
+3. **REVIEW** Do not close the PR yourself. Update the same PR until it is merged. After the merge, delete the branch. Make a new branch for the next working version.
+4. **ENFORCED (path is PROPOSED)** Each PR and each outward-facing change must hold everything a reviewer needs. The reviewer must not download files or open KiCad. Put the files in `HDK/<Project>/review/`:
 
    | File | Content |
    |---|---|
-   | `schematic*.pdf` | PDF plot of **all** schematic sheets, light mode |
-   | `pcb*.pdf` | PDF plot of **all** PCB layers |
-   | `render*.png` / `.jpg` | Renders of the PCB (top, bottom, and 3D view) |
-   | `bom*.csv` | Bill of Materials |
+   | `schematic*.pdf` | PDF plot of all schematic sheets, light mode |
+   | `pcb*.pdf` | PDF plot of all PCB layers |
+   | `render*.png` or `.jpg` | PCB renders (top, bottom, 3D view) |
+   | `bom*.csv` | Bill of materials |
 
-   The PR description summarises what changed and links the files. Regenerate the package on every review iteration so it matches the commit.
-5. **PROPOSED** Generate the package with `kicad-cli` (`sch export pdf`, `pcb export pdf`, `pcb render`, `sch export bom`); see the `review-package` skill.
-6. **REVIEW** The PR template (`template/.github/pull_request_template.md`) carries this checklist.
+   In the PR text, state what changed and link the files. Make the package again for each review round. It must match the commit.
+5. **PROPOSED** Make the package with `kicad-cli`: `sch export pdf`, `pcb export pdf`, `pcb render`, `sch export bom`. Use the `review-package` skill.
+6. **REVIEW** The PR template (`template/.github/pull_request_template.md`) has this checklist.
 
-> Note: free private repos cannot enforce branch rules/rulesets. Until the org plan changes, rule 1 depends on discipline and review.
+> A free private repo cannot enforce branch rules. Rule 1 then depends on discipline and review.
