@@ -1,0 +1,13 @@
+(version 1)
+
+# Mecatron EE rules — rules/04-pcb.md (copper). Copy next to <Project>.kicad_pro and rename to <Project>.kicad_dru.
+(rule "Mecatron min track width 0.2mm"
+	(constraint track_width (min 0.2mm)))
+
+(rule "Mecatron min via 0.6mm diameter"
+	(constraint via_diameter (min 0.6mm))
+	(condition "A.Type == 'Via'"))
+
+(rule "Mecatron min via drill 0.3mm"
+	(constraint hole_size (min 0.3mm))
+	(condition "A.Type == 'Via'"))
