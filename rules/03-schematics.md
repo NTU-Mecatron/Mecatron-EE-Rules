@@ -1,23 +1,24 @@
-# 03 — Schematics
+# 03 Schematics
 
-All **REVIEW** unless noted. Origin: the SOP.
+All rules here are **REVIEW**. Source: the SOP.
 
 ## Structure
-1. Always use hierarchical labels. Exception: a label in a sheet whose parent must not inherit it uses a normal label.
-2. Section off each function (Inputs/Outputs, Power, MCU, …) with a bounding rectangle or a sheet. Label every section: **2.0 mm, bold italics, at the left corner of the boundary rectangle**.
+1. Use hierarchical labels. Exception: use a normal label if the parent sheet must not receive the label.
+2. Mark off each function (inputs and outputs, power, MCU, and so on) with a bounding rectangle or a sheet.
+3. Label each section. Use 2.0 mm bold italic text at the left corner of the rectangle.
 
 ## Power symbols
-1. Power flags are not required.
-2. The label sits where the arrow points (above if pointing up, left if pointing right, …).
-3. Positive rails may face UP, LEFT or RIGHT; negative rails LEFT, RIGHT or DOWN.
-4. The default ground symbol is for `GND` only; remove its `GND` text label.
+1. Power flags are not necessary.
+2. Put the label where the arrow points. Above for an up arrow. Left for a right arrow.
+3. Positive rails face UP, LEFT or RIGHT. Negative rails face LEFT, RIGHT or DOWN.
+4. Use the default ground symbol for `GND` only. Remove its `GND` text label.
 
 ## Grid
-All symbols, text and graphics are on a **1.75 mm** grid, 90° angles only.
+Put all symbols, text and graphics on a 1.75 mm grid. Use 90 degree angles only.
 
-## Aesthetics
-1. All text upright.
-2. A wire between any two symbols, with at least 1 grid unit of wire after each change of direction.
+## Appearance
+1. Keep all text upright.
+2. Put a wire between each two symbols. After each change of direction, add at least 1 grid unit of wire.
 
 ## Annotation
-"Sort by Y", "First free after sheet number × 100".
+Use "Sort by Y". Use "First free after sheet number x 100".
