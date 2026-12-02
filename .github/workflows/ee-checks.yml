@@ -1,8 +1,6 @@
 # Reusable workflow: other repos call this with `uses: NTU-Mecatron/Mecatron-EE-Rules/.github/workflows/ee-checks.yml@main`.
-# NOTE: this repo is PRIVATE. Two settings are needed before other repos can use it (not done yet):
-#  1) this repo: Settings -> Actions -> General -> Access = "Accessible from repositories in the organization"
-#  2) the checkout of this repo's tools/ needs a token with read access: org secret RULES_TOKEN
-#     (fine-grained PAT, contents:read on this repo), passed as `secrets: inherit`. Or make this repo public.
+# NOTE: this repo is PUBLIC, so other repos can call this workflow and check it out without a token.
+# `RULES_TOKEN` stays an optional secret (only needed if the repo is ever made private again).
 name: EE rules (reusable)
 on:
   workflow_call:

@@ -21,3 +21,6 @@ Append-only.
 
 ## 2026-12-02 — Open questions answered
 - Hole position confirmed (centre 3 mm from both edges); name label format `Riley THD | Hao Cheng Jing | Scott CJX` (one line, names only, ` | ` separated, example from maintainer); min silkscreen stroke 0.1 mm. Only the Mecatron mark text/size/placement remains open.
+
+## 2026-12-02 — Repo is public; consolidation fixes (folded into PR #1)
+- User made the repo public. Updated workflow header and README status accordingly (reusable workflow no longer needs RULES_TOKEN; not yet tested from another repo).
