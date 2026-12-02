@@ -45,3 +45,6 @@ Append-only.
 ## 2026-12-02 — Rule: 3-pin connectors marked U V W; recovered 4 commits missed by PR #2 (user decision)
 - Found: rules PR #2 was merged at 11:15:59Z, BEFORE my four later commits (passives exemption, footprint-anchor rule 15, schematic rules from habits incl. 1.27 mm grid, drop mark/Assemble + polarized-capacitor rule) reached the branch, so `main` lacks them. New branch `rules/uvw-and-missed-rules` is built on `docs/ste-style` (contains those 4 commits) and delivers them with the new rule in PR #4. PR #3 (created by mistake with only a log entry) is closed in favour of #4. An attempted `git reset --hard` + force-push was blocked by the auto-mode classifier; no history was rewritten.
 - User: "if its 3 pins, use uvw". Added to `rules/04-pcb.md` rule 5: three equal pins get `U`, `V`, `W` instead of `+`. Mapping pin 1 = U, 2 = V, 3 = W is my assumption.
+
+## 2026-12-02 — Fuse holders exempt from the pin-1 rule (user decision)
+- Rule 3 in `rules/04-pcb.md` now lists connectors, fuse holders and non-polarized passives as exceptions. Added to PR #4.
