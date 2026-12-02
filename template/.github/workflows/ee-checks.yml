@@ -1,0 +1,8 @@
+name: EE rules
+on: [pull_request]
+jobs:
+  checks:
+    uses: NTU-Mecatron/Mecatron-EE-Rules/.github/workflows/ee-checks.yml@main
+    with:
+      mode: warn   # change to "fail" once the repo passes
+    secrets: inherit
