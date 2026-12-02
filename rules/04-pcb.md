@@ -5,7 +5,7 @@ The maintainers gave these rules on 2026-12-02. Tags: **REVIEW** (person or agen
 ## Silkscreen
 1. **REVIEW** Make silkscreen text 1 mm high or more. Make the stroke 0.1 mm or more.
 2. **REVIEW** Hide reference designators on the silkscreen. Usually hide them on the fab layer too. This is not a rule.
-3. **REVIEW** Mark pin 1. Exception: connectors.
+3. **REVIEW** Mark pin 1. Exceptions: connectors, and passive components such as resistors and capacitors.
 4. **REVIEW** On a connector, mark `+` at the positive pin or pins.
 
 ## Board identification
@@ -29,3 +29,4 @@ To use the design rules: copy `template/mecatron.kicad_dru` next to `<Project>.k
 
 ## Open question
 1. Mecatron mark (rule 9): which text, which height, which place on the board?
+2. Polarized capacitors (rule 3): do they need a polarity mark? The maintainer said resistors and capacitors need no pin-1 mark. Polarity was not discussed.

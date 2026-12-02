@@ -28,3 +28,6 @@ Append-only.
 ## 2026-12-02 — Docs rewritten in STE / short style (user-requested)
 - Style: ASD-STE100 + i-have-adhd rules (short sentences, imperative, numbered steps). Rewrote README, AGENTS.md, rules/01-06 (content kept; rule 4 in 02 no longer says "once merged"), template/AGENTS.md and the 3 skills.
 - Not rewritten: AUDIT_LOG.md (history), template files copied from ee-usb-expansion (licenses, docs, citation, .gitignore), `.github/pull_request_template.md`, workflow files, tools/check_repo.py.
+
+## 2026-12-02 — PCB rule 3 exemption for passives (user decision)
+- Maintainer: passive components (resistors, capacitors, and so on) do not need a pin-1 mark. Updated `rules/04-pcb.md` rule 3 on branch docs/ste-style (PR #2). Added open question: polarized capacitors (polarity mark) not discussed.
