@@ -9,7 +9,7 @@ Org-wide rules, template and checks for every NTU-Mecatron electrical-engineerin
 - Parts library: [Mecatron-Kicad](https://github.com/NTU-Mecatron/Mecatron-Kicad).
 
 ## Status / not yet done
-- Reusable workflow cannot be used by other repos until this repo's Actions access and a `RULES_TOKEN` secret are set (repo is private) — see the workflow header.
-- PCB aesthetics (`rules/04-pcb.md`) and the `review/` folder path are PROPOSED.
+- Reusable workflow is callable from other repos now that this repo is public (not yet tested from another repo).
+- PCB aesthetics (`rules/04-pcb.md`) have open questions; the `review/` folder path is PROPOSED.
 - No automatic sync of `AGENTS.md`/template changes into other repos yet.
 - Free private repos cannot enforce branch protection.

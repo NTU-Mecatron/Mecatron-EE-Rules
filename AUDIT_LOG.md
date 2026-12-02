@@ -8,3 +8,19 @@ Append-only.
 - `template/` copied byte-for-byte via `gh api` (read-only) from `NTU-Mecatron/ee-usb-expansion` (HDK/SDK/docs skeleton, 3 licences, citation.cff, .gitignore, pink.png) plus new: AGENTS.md, CLAUDE.md, PR template, CI caller.
 - `tools/check_repo.py`: tested on a synthetic repo in the session scratchpad (bad folder name, missing review/, 0402 in BOM -> 3 failures; `--mode warn` exits 0). Not yet run against any real org repo.
 - Not done: Actions access / RULES_TOKEN; sync workflow; branch protection (unavailable on free private repos); `review/` path and PCB rules need maintainer approval.
+
+## 2026-12-02 — PCB aesthetics supplied by maintainer (branch rules/pcb-aesthetics, PR)
+- Replaced the drafted `rules/04-pcb.md` with the maintainer's list verbatim in intent: silkscreen > 1 mm, refs hidden, pin 1 marked except connectors, `+` on connector positives, name/version/MM.YY, contributor names in order, logo TBC, M3 holes on 1 mm grid, min track 0.2 mm, min via 0.6/0.3 mm.
+- Removed my earlier unsolicited drafts (outline, copper style, placement, DRC screenshot). Recorded 6 open questions instead of guessing (ambiguities: "ref hidden" scope, name order/roles, "above 1 mm", via dia/drill reading, logo, grid origin).
+- Not done: KiCad design-rule template (`.kicad_dru`/net classes) for track/via minimums.
+
+## 2026-12-02 — PCB rule clarifications + design-rule template (same branch/PR)
+- Maintainer answers: (1) ref hidden on silkscreen only, normally on fab too; (2) names ordered most contributions -> vetting; (3) text >= 1 mm; (4) via 0.6 dia / 0.3 drill confirmed; (5) Mecatron mark = silkscreen text; (6) all board edges on 1 mm grid, 3 mm fillet typical, M3 holes at corners 3 mm in at the edge, state reason when not possible.
+- Added `template/mecatron.kicad_dru` (min track 0.2 mm, via dia 0.6, drill 0.3). Verified with kicad-cli 10.0.8 `pcb drc` on a synthetic board in the session scratchpad (no repo board touched): 0.1 mm track and 0.5/0.2 via each produced a rule violation. Not tested on a real project.
+- My interpretation flagged as open question: hole position = 3 mm from both edges. Name label format/mark text still open.
+
+## 2026-12-02 — Open questions answered
+- Hole position confirmed (centre 3 mm from both edges); name label format `Riley THD | Hao Cheng Jing | Scott CJX` (one line, names only, ` | ` separated, example from maintainer); min silkscreen stroke 0.1 mm. Only the Mecatron mark text/size/placement remains open.
+
+## 2026-12-02 — Repo is public; consolidation fixes (folded into PR #1)
+- User made the repo public. Updated workflow header and README status accordingly (reusable workflow no longer needs RULES_TOKEN; not yet tested from another repo).
