@@ -11,7 +11,7 @@ Rules for every electrical-engineering (EE) repo in NTU-Mecatron. Status of each
 | [01-file-structure.md](01-file-structure.md) | Repo layout, project folders, versions, fabrication outputs |
 | [02-library.md](02-library.md) | Mandatory use of the Mecatron KiCad library |
 | [03-schematics.md](03-schematics.md) | Schematic conventions and aesthetics |
-| [04-pcb.md](04-pcb.md) | PCB aesthetics (**all PROPOSED**) |
+| [04-pcb.md](04-pcb.md) | PCB aesthetics (maintainer-supplied; open questions listed) |
 | [05-components.md](05-components.md) | Component selection: THT, SMD, JLCPCB, sizes |
 | [06-review-and-push.md](06-review-and-push.md) | Branching, PRs, the review package |
 
