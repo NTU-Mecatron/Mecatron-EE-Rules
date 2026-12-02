@@ -35,11 +35,7 @@ Fill in these fields on each part (names are exact):
 1. `LCSC`: the LCSC part number for SMD parts. Write `-` if the part has none.
 2. `Element14`: the Element14 order code for THT parts. Write `-` if the part has none.
 3. `sourcing-part-num` and `sourcing-remarks`: the part number and notes for parts that are not on LCSC or Element14 (for example "taobao"; "any green LED, 5mm").
-4. `Assemble`: `1` or `0`. Meaning not defined yet. See the open question.
-5. `Size` (package size, for example 0603) and `Rated V` (for capacitors) where they matter.
+4. `Size` (package size, for example 0603) and `Rated V` (for capacitors) where they matter.
 
 ## Title block
 Fill in title, date, revision and company on each sheet. Use paper size A4 unless the design needs more space.
-
-## Open questions
-1. `Assemble`: what do `1` and `0` mean? In the maintainer's files `1` is on 141 parts and `0` on 33. Both values appear on SMD and THT parts, so it is not the same as the mounting type.

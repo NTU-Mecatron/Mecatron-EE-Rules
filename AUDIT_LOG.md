@@ -38,3 +38,6 @@ Append-only.
 ## 2026-12-02 — Schematic rules updated from the user's habits (user decisions)
 - Grid: 1.27 mm (was 1.75 mm). Rotated text: Reference/Value may be 90 degrees. Adopted from practice: orthogonal wires, UPPERCASE nets, horizontal labels, no-connect flags, part fields (LCSC, Element14, sourcing-*, Assemble, Size, Rated V), one function per sheet, title block, A4 default.
 - Rewrote `rules/03-schematics.md`; `template/AGENTS.md` grid text updated. Open question: meaning of `Assemble` 1/0 (both appear on SMD and THT parts in the sample).
+
+## 2026-12-02 — Rule decisions (user)
+- Mecatron mark: no rule needed; removed (rule 9 and its open question). Polarized capacitors: need a polarity mark (new rule 4; rule 3 exempts connectors and non-polarized passives only). `Assemble` field: ignored; removed from rules/03 with its open question. Anchor rule 15 confirmed; user also approved moving the 21 older footprints to the center (work in Mecatron-Kicad).
