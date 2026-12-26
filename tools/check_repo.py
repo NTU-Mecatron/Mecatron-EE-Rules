@@ -71,7 +71,7 @@ def main():
             for label, pat in need.items():
                 if not list(rv.glob(pat)):
                     bad("review", f"{rv.relative_to(root)}: missing {label} ({pat})")
-            if not any(rv.glob(f"render*.{e}") for e in ("png", "jpg", "jpeg")):
+            if not any(f for e in ("png", "jpg", "jpeg") for f in rv.glob(f"render*.{e}")):
                 bad("review", f"{rv.relative_to(root)}: missing PCB renders (render*.png|jpg)")
 
     fails = 0
