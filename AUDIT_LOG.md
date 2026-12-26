@@ -28,3 +28,9 @@ Append-only.
 ## 2026-12-02 — Docs rewritten in STE / short style (user-requested)
 - Style: ASD-STE100 + i-have-adhd rules (short sentences, imperative, numbered steps). Rewrote README, AGENTS.md, rules/01-06 (content kept; rule 4 in 02 no longer says "once merged"), template/AGENTS.md and the 3 skills.
 - Not rewritten: AUDIT_LOG.md (history), template files copied from ee-usb-expansion (licenses, docs, citation, .gitignore), `.github/pull_request_template.md`, workflow files, tools/check_repo.py.
+
+## 2026-12-26 — Fix the check for PCB renders (branch fix/render-check)
+- Fault: `tools/check_repo.py` never reported missing PCB renders. It used `any()` on `glob` generators, and a generator object is always true.
+- Change: the check now looks at the files that `glob` finds. The rule text (rule 4 in `rules/06-review-and-push.md`) did not change.
+- Test: synthetic project with no render (fails now, passed before) and with one `.png`, `.jpg` or `.jpeg` render (passes).
+- Effect: a repo with a `review/` folder but no renders now gets one more failure. With `mode: warn`, the workflow still passes.
